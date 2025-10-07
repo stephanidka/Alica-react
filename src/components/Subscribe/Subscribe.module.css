@@ -1,0 +1,52 @@
+.form{
+    background-color: #212121;;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.form-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        
+        label{
+            font-size: 16px;
+            margin: 10px;
+        }
+  
+}
+
+input{
+    margin: 5px;
+    width: 90%; /* Ширина инпута - занимает всю ширину контейнера */
+    max-width: 400px; /* Максимальная ширина для ограничения */
+    padding: 10px; /* Внутренние отступы */
+    font-size: 14px; /* Размер текста */
+    border: 1px solid #ccc; /* Светло-серая рамка */
+    border-radius: 2px; /* Скруглённые углы */
+    background-color: white; /* Белый фон */
+    color: #333; /* Цвет текста */
+}
+
+button {
+    width: 50%;
+    margin-top: 10px;
+    display: inline-block;
+    padding: 10px 20px;
+    color: white;
+    background-color: #141414;
+    text-decoration: none;
+    border-radius: 2px;
+  
+  
+}
+
+button:hover {
+    background-color: #363636;
+    color: white;
+
+  }

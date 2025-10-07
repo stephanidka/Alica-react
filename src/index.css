@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Faustina&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poiret+One&display=swap");
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #E7E7E7;
+  background-image: url("src/assets/ein_zuhause_finden/hexen.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #000000;
+  margin: 0;
+  padding: 0; 
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: 1px;
+  }

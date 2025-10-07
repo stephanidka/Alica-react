@@ -1,0 +1,14 @@
+.header {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: white;
+        width: 70vw ;
+  }
+
+  .logo{
+    width: 150px; 
+    height: auto;
+    padding-top: 20px;
+  }

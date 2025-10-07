@@ -1,0 +1,46 @@
+.footer {
+    display: flex;
+    /* flex-shrink: 0; */
+    flex-direction: column;
+    background-color: white;
+    color: black;
+    width: 70vw;
+    text-align: center;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.sociallinks{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    color: black;
+    text-decoration: none;
+
+  }
+  .halle{
+    font-size: x-small;
+    margin-top: 20px;
+    margin-bottom: 30px;
+  }
+  
+  .fb{
+    margin-left: 20px;
+    width: 15px;
+
+  }
+  .ig{
+    margin-right: 20px;
+    width: 15px;
+
+  }
+  .line{
+    height: 1px; 
+    background-color: black; 
+    margin-bottom: 30px;
+}

@@ -1,0 +1,46 @@
+.content {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    margin: auto;
+    width: 70vw;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    } 
+.impressum{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 20px;
+        margin-left: 50px;
+        text-align: left;
+    }
+    h3{
+        letter-spacing: 2px;
+      }
+    .form{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+            
+            label{
+                font-size: 16px;
+                margin: 10px;
+            }
+       
+    }
+    .fb{
+
+        width: 15px;
+    
+    }
+    .ig{
+
+        width: 15px;
+    }
+    .gmail{
+
+        width: 15px;
+    }
